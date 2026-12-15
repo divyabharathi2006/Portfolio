@@ -1,3 +1,9 @@
+<!-- cinematic-vfx-2026:begin -->
+<p align="center">
+  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="PORTFOLIO — CURSOR AGENTS / REVEAL / INTERACTION" />
+</p>
+<!-- cinematic-vfx-2026:end -->
+
 # Animated sites + agent-swarm rebuild
 Open `index.html` (or either site). Needs internet only for Google Fonts.
 
