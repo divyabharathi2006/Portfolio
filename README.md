@@ -1,7 +1,20 @@
 <!-- cinematic-vfx-2026:begin -->
-<p align="center">
-  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="PORTFOLIO — CURSOR AGENTS / REVEAL / INTERACTION" />
-</p>
+<p align="center"><img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Project-specific animated artwork" /></p>
+
+## The motion playground
+
+| Layer | What it demonstrates |
+| --- | --- |
+| Cursor choreography | Animated agents and page assembly |
+| Shared effects | Reveal, scrolling and pointer interactions |
+| Browser experience | Static HTML, CSS and JavaScript |
+
+<details><summary>How to experience it</summary>
+
+Open the existing index.html. See the original instructions below for replay and configuration.
+
+</details>
+
 <!-- cinematic-vfx-2026:end -->
 
 # Animated sites + agent-swarm rebuild
